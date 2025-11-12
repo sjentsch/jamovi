@@ -1,4 +1,3 @@
-
 from math import isnan
 from itertools import islice
 from ezodf import opendoc, newdoc, Table
