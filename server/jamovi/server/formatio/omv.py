@@ -21,6 +21,7 @@ from jamovi.core import ColumnType
 from jamovi.core import DataType
 from jamovi.core import MeasureType
 from jamovi.server.appinfo import app_info
+from jamovi.server.instancemodel import InstanceModel
 
 from ..i18n import _
 
